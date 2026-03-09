@@ -2,6 +2,10 @@
 
 A new Flutter project.
 
+Flutter 3.38
+
+Dart 3.10.4
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
